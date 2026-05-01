@@ -1,0 +1,52 @@
+body{
+    background-color: cadetblue;
+}
+#heading{
+    color: rgb(96, 2, 96);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+#counter{
+    color: rgb(113, 2, 2);
+    font-size: 80px;
+}
+#plus{
+    border: 5px dashed green;
+    border-radius: 5px;
+    padding: 8px 10px;
+    background-color: rgb(251, 251, 129);
+    font-size: 20px;
+    position: relative;
+    left: -20px;
+}
+#plus:hover{
+    cursor: pointer;
+    border: 5px groove brown;
+}
+#reset{
+        border: 5px dashed green;
+    border-radius: 5px;
+    padding: 8px 10px;
+    background-color: rgb(251, 251, 129);
+    font-size: 20px;
+    position: relative;
+    left: 57px;
+}
+#reset:hover{
+        cursor: pointer;
+    border: 5px groove brown;
+
+}
+#minus{
+         border: 5px dashed green;
+    border-radius: 5px;
+    padding: 8px 10px;
+    background-color: rgb(251, 251, 129);
+    font-size: 20px;
+    position: relative;
+    left: 20px;
+}
+#minus:hover{
+        cursor: pointer;
+    border: 5px groove brown;
+}
